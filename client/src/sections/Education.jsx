@@ -20,7 +20,7 @@ export default function Education() {
       <div className="edu-item fade-up" style={{ transitionDelay: "0.3s" }}>
         <div className="edu-year">2020 — 2021</div>
         <div className="edu-degree">Secondary Education — Class X</div>
-        <div className="edu-school">BN High School</div>
+        <div className="edu-school">Jawahar international public school</div>
         <div className="edu-desc">Completed Class 10 Board Examination with strong academic standing. Developed early interest in computers and logical reasoning.</div>
       </div>
     </div>

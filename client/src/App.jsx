@@ -16,6 +16,7 @@ import Profiles from './sections/Profiles.jsx'
 import Contact from './sections/Contact.jsx'
 import Footer from './sections/Footer.jsx'
 import useScrollReveal from './useScrollReveal.js'
+import BackToTop from './components/BackToTop.jsx'
 
 export default function App() {
   const [loading, setLoading] = useState(true)
@@ -47,6 +48,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <BackToTop />
     </>
   )
 }

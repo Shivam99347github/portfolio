@@ -191,5 +191,75 @@ export const projects = [
         "href": "#"
       }
     ]
+  },
+  {
+    "num": "03",
+    "subtitle": "AI × Document Processing",
+    "title": "AI-Powered Customer Complaint Management System",
+    "desc": "A full-stack application that uses LLMs to extract and process pharmaceutical customer complaints from PDF documents.",
+    "features": [
+      "Complaint extraction from PDF documents using LLMs",
+      "LangGraph workflow for summarization",
+      "Risk classification and structured information extraction",
+      "REST APIs built with FastAPI",
+      "PostgreSQL storage and retrieval"
+    ],
+    "tech": [
+      "React",
+      "Redux Toolkit",
+      "FastAPI",
+      "LangGraph",
+      "Groq",
+      "PostgreSQL"
+    ],
+    "links": [
+      {
+        "label": "🔗 Live Demo",
+        "href": "#"
+      },
+      {
+        "label": "⭐ GitHub",
+        "href": "https://github.com/Shivam99347github/ai-complaint-management"
+      },
+      {
+        "label": "📋 Case Study",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "num": "04",
+    "subtitle": "Full Stack E-Commerce",
+    "title": "My Medical Store",
+    "desc": "A full-stack e-commerce web application for a medical store, built with React, Node.js, Express and MongoDB.",
+    "features": [
+      "React frontend styled with React-Bootstrap",
+      "Page navigation with React Router",
+      "Express.js backend, connected to the frontend with Axios",
+      "Product and user data stored in MongoDB using Mongoose",
+      "File uploads handled with Multer"
+    ],
+    "tech": [
+      "React",
+      "React-Bootstrap",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Multer"
+    ],
+    "links": [
+      {
+        "label": "🔗 Live Demo",
+        "href": "#"
+      },
+      {
+        "label": "⭐ GitHub",
+        "href": "https://github.com/Shivam99347github/AI-Based-Healthcare-Assistant.git"
+      },
+      {
+        "label": "📋 Case Study",
+        "href": "#" 
+      }
+    ]
   }
 ]

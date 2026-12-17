@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
+import { projects } from '../data.js'
 
 const stats = [
-  { target: 2, suffix: '+', label: 'Major Projects' },
+  { target: 16, suffix: '+', label: 'Total Projects' },
+  { target: 10, suffix: '', label: 'Freelance Projects' },
+  { target: projects.length, suffix: '', label: 'Major Projects' },
   { target: 5, suffix: '', label: 'Top 5 Hackathon Finalist' },
   { target: 1, suffix: '+', label: 'Internships' },
   { target: 500, suffix: '+', label: 'DSA Problems Target' },
